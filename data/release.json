@@ -1,0 +1,109 @@
+{
+  "archive_sha256": "e624039d41379571a00f17927bec0e61727785796be1bb8bbf663ddc8de06360",
+  "members": [
+    {
+      "bytes": 78336,
+      "cli_header": false,
+      "path": "CPUIDAPI.dll",
+      "pe_machine": "0x14c",
+      "sha256": "3f3545a010c3578e24ebf423989f745e73e643d4378ee33597bd2db7ff933b2c"
+    },
+    {
+      "assembly_refs": [
+        "mscorlib",
+        "spdrwcore"
+      ],
+      "bytes": 18432,
+      "cli_header": true,
+      "module_refs": [],
+      "path": "spdrwcli.exe",
+      "pe_machine": "0x14c",
+      "requires_32_bit": true,
+      "sha256": "42a821c976e6b137617a62a781bc31d319b5220daaf2ec525f83e14178e0c38b",
+      "version": "2.23.12.10"
+    },
+    {
+      "assembly_refs": [
+        "System",
+        "System.Core",
+        "System.Data",
+        "System.ServiceProcess",
+        "mscorlib"
+      ],
+      "bytes": 175616,
+      "cli_header": true,
+      "module_refs": [
+        "CPUIDAPI.dll",
+        "advapi32.dll",
+        "kernel32.dll"
+      ],
+      "path": "spdrwcore.dll",
+      "pe_machine": "0x14c",
+      "requires_32_bit": true,
+      "selected_method_counts": {
+        "DDR4": {
+          "get_CrcStatus": 1,
+          "get_SerialNumber": 1,
+          "set_SerialNumber": 0
+        },
+        "DDR5": {
+          "get_CrcStatus": 1,
+          "get_SerialNumber": 1,
+          "set_SerialNumber": 0
+        },
+        "Eeprom": {
+          "Read": 4,
+          "Update": 4,
+          "Verify": 4,
+          "Write": 4
+        }
+      },
+      "sha256": "ba309939b6949aa89da9e9b3d629d74a223f4c85a4517a588c2dd1c8931a257f",
+      "version": "2.23.12.10"
+    },
+    {
+      "assembly_refs": [
+        "System",
+        "System.Configuration",
+        "System.Core",
+        "System.Data",
+        "System.Drawing",
+        "System.Windows.Forms",
+        "mscorlib",
+        "oXPHdofRJXMUPrXIGLNahDKonfqt",
+        "spdrwcore"
+      ],
+      "bytes": 566784,
+      "cli_header": true,
+      "module_refs": [
+        "dwmapi.dll",
+        "gdi32.dll",
+        "kernel32.dll",
+        "shell32.dll",
+        "user32.dll"
+      ],
+      "path": "spdrwgui.exe",
+      "pe_machine": "0x14c",
+      "requires_32_bit": true,
+      "sha256": "ef8d5a53a8a94f74caea0d8ca8577adb48e605bdc65be1bd252c917f6308db72",
+      "version": "2.23.12.10"
+    },
+    {
+      "bytes": 52,
+      "path": "tools/latest_arduino_firmware.cmd",
+      "sha256": "7e8ba26df16e0c0f9487feea80e3445230cf20cb3d601f4b6e03d4f1b0fc392b"
+    },
+    {
+      "bytes": 38,
+      "path": "tools/remove_driver.cmd",
+      "sha256": "42f385f032f12de65f110612665ec72a47ce801295563d5c9ef000237f41c0ec"
+    },
+    {
+      "bytes": 32,
+      "path": "tools/restore_default_settings.cmd",
+      "sha256": "98623cb218cad1d8ef6b084c66f5ea8f6856603b9c3ffed2295013502168aea4"
+    }
+  ],
+  "release": "https://github.com/1a2m3/SPD-Reader-Writer/releases/tag/20231210",
+  "source": "20231210.zip"
+}
